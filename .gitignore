@@ -4,3 +4,7 @@ src/TradeValidatorCore/obj
 tests/TradeValidatorCore.Tests/bin
 tests/TradeValidatorCore.Tests/obj
 TradeValidator.sln.DotSettings.user
+.vs/TradeValidator/CopilotIndices
+.vs/TradeValidator/v18
+.vs/TradeValidator/DesignTimeBuild
+.vs/TradeValidator/FileContentIndex

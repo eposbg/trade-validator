@@ -4,7 +4,7 @@ using TradeValidatorCore.Model;
 
 namespace TradeValidatorCoreTests;
 
-public class UnitTest1
+public class TradeProcessorTests
 {
     [Fact]
     public async Task TestTradeValidator()
@@ -24,7 +24,7 @@ public class UnitTest1
         var result = await tradeBatchProcessor.ProcessAsync(batch, cts.Token);
         
         Assert.Equal(3, result.Count);
+        Assert.False(result[1].IsAccepted);
         Assert.False(result[2].IsAccepted);
-        Assert.False(result[3].IsAccepted);
     }
 }
