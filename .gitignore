@@ -1,0 +1,6 @@
+.idea/.idea.TradeValidator
+src/TradeValidatorCore/bin
+src/TradeValidatorCore/obj
+tests/TradeValidatorCore.Tests/bin
+tests/TradeValidatorCore.Tests/obj
+TradeValidator.sln.DotSettings.user

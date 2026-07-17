@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradeValidatorCore", "src\TradeValidatorCore\TradeValidatorCore.csproj", "{04601ED7-0588-4B3A-AB18-95395B9DE566}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TradeValidatorCore.Tests", "tests\TradeValidatorCore.Tests\TradeValidatorCore.Tests.csproj", "{607E4EE5-2909-472C-9933-BC1319DD7F9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04601ED7-0588-4B3A-AB18-95395B9DE566}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04601ED7-0588-4B3A-AB18-95395B9DE566}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04601ED7-0588-4B3A-AB18-95395B9DE566}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04601ED7-0588-4B3A-AB18-95395B9DE566}.Release|Any CPU.Build.0 = Release|Any CPU
+		{607E4EE5-2909-472C-9933-BC1319DD7F9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{607E4EE5-2909-472C-9933-BC1319DD7F9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{607E4EE5-2909-472C-9933-BC1319DD7F9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{607E4EE5-2909-472C-9933-BC1319DD7F9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
